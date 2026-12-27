@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "boat": "extreme-47",
- "build": "2026-12-26",
+ "build": "2026-12-27",
  "standIn": false,
  "bounds": {
   "min": [
@@ -122,14 +122,14 @@
    "id": "hull",
    "files": {
     "high": {
-     "url": "hull.high.05504600.glb",
-     "bytes": 3782820,
-     "triangles": 252630
+     "url": "hull.high.9113a7c7.glb",
+     "bytes": 4486044,
+     "triangles": 246690
     },
     "low": {
-     "url": "hull.low.124b1568.glb",
-     "bytes": 1186752,
-     "triangles": 85547
+     "url": "hull.low.d89db040.glb",
+     "bytes": 1559184,
+     "triangles": 93253
     }
    },
    "light": [
@@ -139,15 +139,15 @@
        "storage"
       ]
      },
-     "range": 1.82,
+     "range": 2.166,
      "files": {
       "high": {
-       "url": "hull.storage.light.ff31e1b9.webp",
-       "bytes": 195428
+       "url": "hull.storage.light.a642eb8c.webp",
+       "bytes": 225632
       },
       "low": {
-       "url": "hull.storage.light.low.264c1439.webp",
-       "bytes": 67664
+       "url": "hull.storage.light.low.4a3ab0bd.webp",
+       "bytes": 83008
       }
      }
     },
@@ -157,15 +157,15 @@
        "bow"
       ]
      },
-     "range": 3.521,
+     "range": 3.533,
      "files": {
       "high": {
-       "url": "hull.bow.light.09d933dd.webp",
-       "bytes": 366052
+       "url": "hull.bow.light.96d741bc.webp",
+       "bytes": 325308
       },
       "low": {
-       "url": "hull.bow.light.low.0789f657.webp",
-       "bytes": 148248
+       "url": "hull.bow.light.low.3a0cc909.webp",
+       "bytes": 115510
       }
      }
     },
@@ -178,15 +178,15 @@
        "full"
       ]
      },
-     "range": 3.609,
+     "range": 3.617,
      "files": {
       "high": {
-       "url": "hull.console-full.light.67440622.webp",
-       "bytes": 387448
+       "url": "hull.console-full.light.0b6ed777.webp",
+       "bytes": 315890
       },
       "low": {
-       "url": "hull.console-full.light.low.85c77fae.webp",
-       "bytes": 155250
+       "url": "hull.console-full.light.low.3da3ace6.webp",
+       "bytes": 114190
       }
      }
     },
@@ -196,15 +196,15 @@
        "console"
       ]
      },
-     "range": 3.609,
+     "range": 3.617,
      "files": {
       "high": {
-       "url": "hull.console.light.10d9588c.webp",
-       "bytes": 389368
+       "url": "hull.console.light.60fb3d53.webp",
+       "bytes": 327792
       },
       "low": {
-       "url": "hull.console.light.low.c28eabd7.webp",
-       "bytes": 155808
+       "url": "hull.console.light.low.98d07ef5.webp",
+       "bytes": 115916
       }
      }
     },
@@ -214,28 +214,28 @@
        "pedestal"
       ]
      },
-     "range": 3.629,
+     "range": 3.635,
      "files": {
       "high": {
-       "url": "hull.pedestal.light.f63f798d.webp",
-       "bytes": 386340
+       "url": "hull.pedestal.light.b49ce04b.webp",
+       "bytes": 318790
       },
       "low": {
-       "url": "hull.pedestal.light.low.a6369321.webp",
-       "bytes": 156138
+       "url": "hull.pedestal.light.low.6f9ed1f8.webp",
+       "bytes": 114824
       }
      }
     },
     {
-     "range": 3.631,
+     "range": 3.635,
      "files": {
       "high": {
-       "url": "hull.benches.light.1d07900e.webp",
-       "bytes": 393724
+       "url": "hull.benches.light.d7905a22.webp",
+       "bytes": 326852
       },
       "low": {
-       "url": "hull.benches.light.low.5941e167.webp",
-       "bytes": 156658
+       "url": "hull.benches.light.low.adc9c229.webp",
+       "bytes": 115800
       }
      }
     }
@@ -251,14 +251,14 @@
    },
    "files": {
     "high": {
-     "url": "hull-side.high.0357ad05.glb",
-     "bytes": 166236,
-     "triangles": 6140
+     "url": "hull-side.high.12d09137.glb",
+     "bytes": 164904,
+     "triangles": 6157
     },
     "low": {
-     "url": "hull-side.low.7bd8c40e.glb",
-     "bytes": 62612,
-     "triangles": 2170
+     "url": "hull-side.low.cda9f140.glb",
+     "bytes": 80876,
+     "triangles": 4000
     }
    },
    "light": [
@@ -271,12 +271,12 @@
      "range": 0.3,
      "files": {
       "high": {
-       "url": "hull-side.storage.light.a023edcb.webp",
-       "bytes": 52508
+       "url": "hull-side.storage.light.9b0c3cc8.webp",
+       "bytes": 37616
       },
       "low": {
-       "url": "hull-side.storage.light.low.88e8e867.webp",
-       "bytes": 13548
+       "url": "hull-side.storage.light.low.9cf5bd56.webp",
+       "bytes": 15232
       }
      }
     },
@@ -286,15 +286,15 @@
        "bow"
       ]
      },
-     "range": 3.285,
+     "range": 3.289,
      "files": {
       "high": {
-       "url": "hull-side.bow.light.e806f7a4.webp",
-       "bytes": 51660
+       "url": "hull-side.bow.light.2063ce75.webp",
+       "bytes": 26916
       },
       "low": {
-       "url": "hull-side.bow.light.low.8a59721d.webp",
-       "bytes": 19654
+       "url": "hull-side.bow.light.low.11aa2f58.webp",
+       "bytes": 11004
       }
      }
     },
@@ -307,15 +307,15 @@
        "full"
       ]
      },
-     "range": 3.5,
+     "range": 3.504,
      "files": {
       "high": {
-       "url": "hull-side.console-full.light.62cc57b2.webp",
-       "bytes": 53448
+       "url": "hull-side.console-full.light.da1daa93.webp",
+       "bytes": 24314
       },
       "low": {
-       "url": "hull-side.console-full.light.low.4bdba045.webp",
-       "bytes": 20886
+       "url": "hull-side.console-full.light.low.38c82b1d.webp",
+       "bytes": 10214
       }
      }
     },
@@ -325,28 +325,28 @@
        "console"
       ]
      },
-     "range": 3.5,
+     "range": 3.504,
      "files": {
       "high": {
-       "url": "hull-side.console.light.d981f8af.webp",
-       "bytes": 55226
+       "url": "hull-side.console.light.73513d93.webp",
+       "bytes": 25826
       },
       "low": {
-       "url": "hull-side.console.light.low.10d0c304.webp",
-       "bytes": 21624
+       "url": "hull-side.console.light.low.1dc8cd76.webp",
+       "bytes": 10536
       }
      }
     },
     {
-     "range": 3.506,
+     "range": 3.508,
      "files": {
       "high": {
-       "url": "hull-side.benches.light.4e35e527.webp",
-       "bytes": 57360
+       "url": "hull-side.benches.light.a8767e77.webp",
+       "bytes": 28480
       },
       "low": {
-       "url": "hull-side.benches.light.low.dfb066a5.webp",
-       "bytes": 22010
+       "url": "hull-side.benches.light.low.2787ce78.webp",
+       "bytes": 10928
       }
      }
     }
@@ -361,27 +361,27 @@
    },
    "files": {
     "high": {
-     "url": "hull-side-pedestal.high.30f4f296.glb",
-     "bytes": 232220,
-     "triangles": 15693
+     "url": "hull-side-pedestal.high.2d618291.glb",
+     "bytes": 287716,
+     "triangles": 12706
     },
     "low": {
-     "url": "hull-side-pedestal.low.c71b80f4.glb",
-     "bytes": 97648,
-     "triangles": 4731
+     "url": "hull-side-pedestal.low.8ef4e5ca.glb",
+     "bytes": 138476,
+     "triangles": 6778
     }
    },
    "light": [
     {
-     "range": 3.502,
+     "range": 3.508,
      "files": {
       "high": {
-       "url": "hull-side-pedestal.pedestal.light.cf788e9b.webp",
-       "bytes": 55414
+       "url": "hull-side-pedestal.pedestal.light.dfebcbfa.webp",
+       "bytes": 30798
       },
       "low": {
-       "url": "hull-side-pedestal.pedestal.light.low.b14eb3d2.webp",
-       "bytes": 25484
+       "url": "hull-side-pedestal.pedestal.light.low.adc61d7b.webp",
+       "bytes": 12346
       }
      }
     }
@@ -396,14 +396,14 @@
    },
    "files": {
     "high": {
-     "url": "interior-tiller.high.74a66dd1.glb",
-     "bytes": 358876,
-     "triangles": 30953
+     "url": "interior-tiller.high.533188f7.glb",
+     "bytes": 378192,
+     "triangles": 27405
     },
     "low": {
-     "url": "interior-tiller.low.7534b411.glb",
-     "bytes": 193828,
-     "triangles": 13107
+     "url": "interior-tiller.low.1e8953eb.glb",
+     "bytes": 220368,
+     "triangles": 11983
     }
    },
    "light": [
@@ -416,12 +416,12 @@
      "range": 0.3,
      "files": {
       "high": {
-       "url": "interior-tiller.storage.light.546a858e.webp",
-       "bytes": 65522
+       "url": "interior-tiller.storage.light.09bd1f02.webp",
+       "bytes": 53446
       },
       "low": {
-       "url": "interior-tiller.storage.light.low.0d5c734a.webp",
-       "bytes": 6548
+       "url": "interior-tiller.storage.light.low.e3c84408.webp",
+       "bytes": 12454
       }
      }
     },
@@ -431,28 +431,28 @@
        "pedestal"
       ]
      },
-     "range": 3.5,
+     "range": 3.502,
      "files": {
       "high": {
-       "url": "interior-tiller.pedestal.light.419c5605.webp",
-       "bytes": 59508
+       "url": "interior-tiller.pedestal.light.059609fb.webp",
+       "bytes": 47214
       },
       "low": {
-       "url": "interior-tiller.pedestal.light.low.18364a35.webp",
-       "bytes": 14936
+       "url": "interior-tiller.pedestal.light.low.ee304603.webp",
+       "bytes": 16322
       }
      }
     },
     {
-     "range": 3.508,
+     "range": 3.512,
      "files": {
       "high": {
-       "url": "interior-tiller.benches.light.1a71b121.webp",
-       "bytes": 62590
+       "url": "interior-tiller.benches.light.6d16603c.webp",
+       "bytes": 47518
       },
       "low": {
-       "url": "interior-tiller.benches.light.low.ab5fb103.webp",
-       "bytes": 15570
+       "url": "interior-tiller.benches.light.low.c7ed3554.webp",
+       "bytes": 15906
       }
      }
     }
@@ -473,14 +473,14 @@
    ],
    "files": {
     "high": {
-     "url": "fuel-tiller.high.e17a5bb1.glb",
-     "bytes": 55896,
-     "triangles": 4775
+     "url": "fuel-tiller.high.301ebd55.glb",
+     "bytes": 60848,
+     "triangles": 4631
     },
     "low": {
-     "url": "fuel-tiller.low.562956bf.glb",
-     "bytes": 28772,
-     "triangles": 1706
+     "url": "fuel-tiller.low.bf37947d.glb",
+     "bytes": 31880,
+     "triangles": 1629
     }
    },
    "light": [
@@ -493,25 +493,25 @@
      "range": 0.3,
      "files": {
       "high": {
-       "url": "fuel-tiller.storage.light.9cd94bc8.webp",
-       "bytes": 13074
+       "url": "fuel-tiller.storage.light.d4af3b20.webp",
+       "bytes": 4752
       },
       "low": {
-       "url": "fuel-tiller.storage.light.low.e83c49f3.webp",
-       "bytes": 8476
+       "url": "fuel-tiller.storage.light.low.7e32b998.webp",
+       "bytes": 2014
       }
      }
     },
     {
-     "range": 3.27,
+     "range": 3.564,
      "files": {
       "high": {
-       "url": "fuel-tiller.benches.light.a27dd494.webp",
-       "bytes": 18840
+       "url": "fuel-tiller.benches.light.0283d3ce.webp",
+       "bytes": 9960
       },
       "low": {
-       "url": "fuel-tiller.benches.light.low.f3aae3b8.webp",
-       "bytes": 9590
+       "url": "fuel-tiller.benches.light.low.3b2f049a.webp",
+       "bytes": 4306
       }
      }
     }
@@ -526,27 +526,27 @@
    },
    "files": {
     "high": {
-     "url": "seats-benches.high.7e3466d3.glb",
-     "bytes": 315468,
-     "triangles": 17665
+     "url": "seats-benches.high.ec08e270.glb",
+     "bytes": 373316,
+     "triangles": 20380
     },
     "low": {
-     "url": "seats-benches.low.d52be602.glb",
-     "bytes": 135772,
-     "triangles": 6598
+     "url": "seats-benches.low.d1a58fb2.glb",
+     "bytes": 194284,
+     "triangles": 10620
     }
    },
    "light": [
     {
-     "range": 3.654,
+     "range": 3.643,
      "files": {
       "high": {
-       "url": "seats-benches.benches.light.0f96e0d9.webp",
-       "bytes": 55830
+       "url": "seats-benches.benches.light.cd0a092f.webp",
+       "bytes": 53224
       },
       "low": {
-       "url": "seats-benches.benches.light.low.1c791502.webp",
-       "bytes": 27156
+       "url": "seats-benches.benches.light.low.322cc739.webp",
+       "bytes": 20488
       }
      }
     }
@@ -561,27 +561,27 @@
    },
    "files": {
     "high": {
-     "url": "bench-front.high.08645681.glb",
-     "bytes": 113128,
-     "triangles": 4327
+     "url": "bench-front.high.6152e1b0.glb",
+     "bytes": 169068,
+     "triangles": 6083
     },
     "low": {
-     "url": "bench-front.low.39d7bf24.glb",
-     "bytes": 61712,
-     "triangles": 1795
+     "url": "bench-front.low.9c6c6a2f.glb",
+     "bytes": 79848,
+     "triangles": 2650
     }
    },
    "light": [
     {
-     "range": 3.764,
+     "range": 3.766,
      "files": {
       "high": {
-       "url": "bench-front.benches.light.ea8691e3.webp",
-       "bytes": 18030
+       "url": "bench-front.benches.light.165c2cc9.webp",
+       "bytes": 29664
       },
       "low": {
-       "url": "bench-front.benches.light.low.9cc7c6f1.webp",
-       "bytes": 13018
+       "url": "bench-front.benches.light.low.97d08043.webp",
+       "bytes": 12182
       }
      }
     }
@@ -614,14 +614,14 @@
    ],
    "files": {
     "high": {
-     "url": "transom-standard.high.a9bec4f8.glb",
-     "bytes": 47724,
-     "triangles": 1306
+     "url": "transom-standard.high.e6088f6f.glb",
+     "bytes": 63320,
+     "triangles": 1765
     },
     "low": {
-     "url": "transom-standard.low.a0672347.glb",
-     "bytes": 20884,
-     "triangles": 534
+     "url": "transom-standard.low.e2f05219.glb",
+     "bytes": 35028,
+     "triangles": 964
     }
    },
    "light": [
@@ -631,28 +631,28 @@
        "console"
       ]
      },
-     "range": 3.412,
+     "range": 3.41,
      "files": {
       "high": {
-       "url": "transom-standard.console-tohatsu.light.90c7684b.webp",
-       "bytes": 30636
+       "url": "transom-standard.console-tohatsu.light.4c769e30.webp",
+       "bytes": 29060
       },
       "low": {
-       "url": "transom-standard.console-tohatsu.light.low.0b862b1f.webp",
-       "bytes": 11106
+       "url": "transom-standard.console-tohatsu.light.low.11916371.webp",
+       "bytes": 11786
       }
      }
     },
     {
-     "range": 3.387,
+     "range": 3.377,
      "files": {
       "high": {
-       "url": "transom-standard.benches.light.da7accf9.webp",
-       "bytes": 29716
+       "url": "transom-standard.benches.light.06ca771e.webp",
+       "bytes": 28550
       },
       "low": {
-       "url": "transom-standard.benches.light.low.3932205c.webp",
-       "bytes": 11076
+       "url": "transom-standard.benches.light.low.d3b244c1.webp",
+       "bytes": 11722
       }
      }
     }
@@ -683,14 +683,14 @@
    ],
    "files": {
     "high": {
-     "url": "transom-cut.high.34f9355d.glb",
-     "bytes": 144544,
-     "triangles": 7420
+     "url": "transom-cut.high.079b8a70.glb",
+     "bytes": 179696,
+     "triangles": 7653
     },
     "low": {
-     "url": "transom-cut.low.9f271591.glb",
-     "bytes": 67560,
-     "triangles": 2635
+     "url": "transom-cut.low.38d19b9f.glb",
+     "bytes": 71892,
+     "triangles": 2571
     }
    },
    "light": [
@@ -700,15 +700,15 @@
        "storage"
       ]
      },
-     "range": 2.125,
+     "range": 2.139,
      "files": {
       "high": {
-       "url": "transom-cut.storage.light.ae8f1f03.webp",
-       "bytes": 45934
+       "url": "transom-cut.storage.light.3ca009f9.webp",
+       "bytes": 53352
       },
       "low": {
-       "url": "transom-cut.storage.light.low.9716da98.webp",
-       "bytes": 20378
+       "url": "transom-cut.storage.light.low.09612942.webp",
+       "bytes": 19160
       }
      }
     },
@@ -718,28 +718,28 @@
        "console"
       ]
      },
-     "range": 3.496,
+     "range": 3.477,
      "files": {
       "high": {
-       "url": "transom-cut.console.light.0bddb283.webp",
-       "bytes": 49684
+       "url": "transom-cut.console.light.1c83f5df.webp",
+       "bytes": 53558
       },
       "low": {
-       "url": "transom-cut.console.light.low.5bf28664.webp",
-       "bytes": 22702
+       "url": "transom-cut.console.light.low.7c054bea.webp",
+       "bytes": 18834
       }
      }
     },
     {
-     "range": 3.205,
+     "range": 3.186,
      "files": {
       "high": {
-       "url": "transom-cut.pedestal.light.a5291fb7.webp",
-       "bytes": 53216
+       "url": "transom-cut.pedestal.light.5d7a597b.webp",
+       "bytes": 58458
       },
       "low": {
-       "url": "transom-cut.pedestal.light.low.ebf74792.webp",
-       "bytes": 23916
+       "url": "transom-cut.pedestal.light.low.5dd8fba2.webp",
+       "bytes": 20424
       }
      }
     }
@@ -769,14 +769,14 @@
    ],
    "files": {
     "high": {
-     "url": "bracket-two-piece.high.b54bdafc.glb",
-     "bytes": 111964,
-     "triangles": 8598
+     "url": "bracket-two-piece.high.8991aba0.glb",
+     "bytes": 138996,
+     "triangles": 8692
     },
     "low": {
-     "url": "bracket-two-piece.low.81167bf1.glb",
-     "bytes": 34728,
-     "triangles": 2442
+     "url": "bracket-two-piece.low.0ed98775.glb",
+     "bytes": 65568,
+     "triangles": 2527
     }
    }
   },
@@ -793,14 +793,14 @@
    },
    "files": {
     "high": {
-     "url": "mount-tohatsu50.high.3bef7941.glb",
-     "bytes": 142572,
-     "triangles": 8640
+     "url": "mount-tohatsu50.high.16310034.glb",
+     "bytes": 142344,
+     "triangles": 8809
     },
     "low": {
-     "url": "mount-tohatsu50.low.4baeb1df.glb",
-     "bytes": 57492,
-     "triangles": 2882
+     "url": "mount-tohatsu50.low.9fc84799.glb",
+     "bytes": 68336,
+     "triangles": 3503
     }
    }
   },
@@ -820,14 +820,14 @@
    },
    "files": {
     "high": {
-     "url": "fuel-tohatsu50-tiller.high.305bbdb3.glb",
-     "bytes": 29564,
-     "triangles": 2940
+     "url": "fuel-tohatsu50-tiller.high.9d3ec667.glb",
+     "bytes": 30304,
+     "triangles": 3086
     },
     "low": {
-     "url": "fuel-tohatsu50-tiller.low.26477f18.glb",
-     "bytes": 19224,
-     "triangles": 1237
+     "url": "fuel-tohatsu50-tiller.low.e16af3cd.glb",
+     "bytes": 22616,
+     "triangles": 1214
     }
    }
   },
@@ -847,14 +847,14 @@
    },
    "files": {
     "high": {
-     "url": "battery-tiller.high.12c4842c.glb",
-     "bytes": 192780,
-     "triangles": 13646
+     "url": "battery-tiller.high.8b51d075.glb",
+     "bytes": 239316,
+     "triangles": 13455
     },
     "low": {
-     "url": "battery-tiller.low.fe91e19d.glb",
-     "bytes": 92600,
-     "triangles": 5689
+     "url": "battery-tiller.low.79b860f2.glb",
+     "bytes": 125560,
+     "triangles": 6159
     }
    }
   },
@@ -871,14 +871,14 @@
    },
    "files": {
     "high": {
-     "url": "mount-adjustable.high.5fea973d.glb",
-     "bytes": 168572,
-     "triangles": 13044
+     "url": "mount-adjustable.high.460475a0.glb",
+     "bytes": 256228,
+     "triangles": 17276
     },
     "low": {
-     "url": "mount-adjustable.low.6d9ef47e.glb",
-     "bytes": 79504,
-     "triangles": 4927
+     "url": "mount-adjustable.low.3f6e20eb.glb",
+     "bytes": 115184,
+     "triangles": 5974
     }
    }
   },
@@ -906,14 +906,14 @@
    ],
    "files": {
     "high": {
-     "url": "battery-hung.high.32193626.glb",
-     "bytes": 218512,
-     "triangles": 12623
+     "url": "battery-hung.high.556bc40b.glb",
+     "bytes": 266548,
+     "triangles": 12339
     },
     "low": {
-     "url": "battery-hung.low.3ef81aed.glb",
-     "bytes": 94260,
-     "triangles": 4589
+     "url": "battery-hung.low.b84e083b.glb",
+     "bytes": 126304,
+     "triangles": 4869
     }
    }
   },
@@ -929,14 +929,14 @@
    },
    "files": {
     "high": {
-     "url": "rigging-suzuki60-pedestal.high.455dfce1.glb",
-     "bytes": 90532,
-     "triangles": 11734
+     "url": "rigging-suzuki60-pedestal.high.db58c087.glb",
+     "bytes": 146260,
+     "triangles": 13480
     },
     "low": {
-     "url": "rigging-suzuki60-pedestal.low.099b505f.glb",
-     "bytes": 48192,
-     "triangles": 5210
+     "url": "rigging-suzuki60-pedestal.low.a8b6ad30.glb",
+     "bytes": 95280,
+     "triangles": 5701
     }
    }
   },
@@ -953,14 +953,14 @@
    },
    "files": {
     "high": {
-     "url": "mount-mercury40.high.50751229.glb",
-     "bytes": 307404,
-     "triangles": 26255
+     "url": "mount-mercury40.high.4fa9b559.glb",
+     "bytes": 386124,
+     "triangles": 30979
     },
     "low": {
-     "url": "mount-mercury40.low.92478144.glb",
-     "bytes": 124728,
-     "triangles": 9626
+     "url": "mount-mercury40.low.4d4029be.glb",
+     "bytes": 167720,
+     "triangles": 11158
     }
    }
   },
@@ -973,27 +973,27 @@
    },
    "files": {
     "high": {
-     "url": "pedestal.high.836032cb.glb",
-     "bytes": 1091712,
-     "triangles": 64313
+     "url": "pedestal.high.d65386f8.glb",
+     "bytes": 1249700,
+     "triangles": 76012
     },
     "low": {
-     "url": "pedestal.low.41870569.glb",
-     "bytes": 414184,
-     "triangles": 23875
+     "url": "pedestal.low.fc726aa1.glb",
+     "bytes": 543576,
+     "triangles": 31212
     }
    },
    "light": [
     {
-     "range": 3.705,
+     "range": 3.709,
      "files": {
       "high": {
-       "url": "pedestal.pedestal.light.7849f65b.webp",
-       "bytes": 114238
+       "url": "pedestal.pedestal.light.670440da.webp",
+       "bytes": 97124
       },
       "low": {
-       "url": "pedestal.pedestal.light.low.f2c30344.webp",
-       "bytes": 42520
+       "url": "pedestal.pedestal.light.low.5c10b924.webp",
+       "bytes": 33820
       }
      }
     }
@@ -1008,27 +1008,27 @@
    },
    "files": {
     "high": {
-     "url": "seat-inflatable.high.9f6dfb3a.glb",
-     "bytes": 293272,
-     "triangles": 21836
+     "url": "seat-inflatable.high.c113de47.glb",
+     "bytes": 341504,
+     "triangles": 25299
     },
     "low": {
-     "url": "seat-inflatable.low.15b08461.glb",
-     "bytes": 114708,
-     "triangles": 7661
+     "url": "seat-inflatable.low.1d7482bf.glb",
+     "bytes": 137108,
+     "triangles": 9493
     }
    },
    "light": [
     {
-     "range": 3.738,
+     "range": 3.736,
      "files": {
       "high": {
-       "url": "seat-inflatable.pedestal.light.c854f184.webp",
-       "bytes": 43502
+       "url": "seat-inflatable.pedestal.light.ed7053ad.webp",
+       "bytes": 36670
       },
       "low": {
-       "url": "seat-inflatable.pedestal.light.low.c97162a4.webp",
-       "bytes": 17472
+       "url": "seat-inflatable.pedestal.light.low.edd7d1b6.webp",
+       "bytes": 12186
       }
      }
     }
@@ -1043,14 +1043,14 @@
    },
    "files": {
     "high": {
-     "url": "console.high.91ba9747.glb",
-     "bytes": 1006968,
-     "triangles": 77545
+     "url": "console.high.160ecd92.glb",
+     "bytes": 1285524,
+     "triangles": 76782
     },
     "low": {
-     "url": "console.low.9c831d22.glb",
-     "bytes": 461932,
-     "triangles": 28387
+     "url": "console.low.9e7625b7.glb",
+     "bytes": 567472,
+     "triangles": 30669
     }
    },
    "light": [
@@ -1060,28 +1060,28 @@
        "bow"
       ]
      },
-     "range": 3.361,
+     "range": 3.375,
      "files": {
       "high": {
-       "url": "console.bow.light.946b48fd.webp",
-       "bytes": 114922
+       "url": "console.bow.light.45b40b71.webp",
+       "bytes": 278982
       },
       "low": {
-       "url": "console.bow.light.low.9635ac6b.webp",
-       "bytes": 44426
+       "url": "console.bow.light.low.05f5509d.webp",
+       "bytes": 98814
       }
      }
     },
     {
-     "range": 3.789,
+     "range": 3.791,
      "files": {
       "high": {
-       "url": "console.console.light.f4afef71.webp",
-       "bytes": 115896
+       "url": "console.console.light.9c179b41.webp",
+       "bytes": 266192
       },
       "low": {
-       "url": "console.console.light.low.8818d6b6.webp",
-       "bytes": 45874
+       "url": "console.console.light.low.a054da0d.webp",
+       "bytes": 93386
       }
      }
     }
@@ -1096,14 +1096,14 @@
    },
    "files": {
     "high": {
-     "url": "deck-console.high.3e043cbe.glb",
-     "bytes": 245076,
-     "triangles": 13624
+     "url": "deck-console.high.4cbdbe0f.glb",
+     "bytes": 314996,
+     "triangles": 19201
     },
     "low": {
-     "url": "deck-console.low.0b80bb79.glb",
-     "bytes": 100820,
-     "triangles": 5087
+     "url": "deck-console.low.fb92b469.glb",
+     "bytes": 148952,
+     "triangles": 6279
     }
    },
    "light": [
@@ -1113,28 +1113,28 @@
        "bow"
       ]
      },
-     "range": 2.66,
+     "range": 2.68,
      "files": {
       "high": {
-       "url": "deck-console.bow.light.1998207f.webp",
-       "bytes": 73958
+       "url": "deck-console.bow.light.e2035fc5.webp",
+       "bytes": 68058
       },
       "low": {
-       "url": "deck-console.bow.light.low.4ce64d43.webp",
-       "bytes": 30128
+       "url": "deck-console.bow.light.low.62ea1470.webp",
+       "bytes": 19624
       }
      }
     },
     {
-     "range": 2.738,
+     "range": 2.747,
      "files": {
       "high": {
-       "url": "deck-console.console.light.f6c16a3e.webp",
-       "bytes": 74914
+       "url": "deck-console.console.light.4d340a86.webp",
+       "bytes": 68964
       },
       "low": {
-       "url": "deck-console.console.light.low.3209a4a8.webp",
-       "bytes": 30932
+       "url": "deck-console.console.light.low.ca62a38b.webp",
+       "bytes": 20104
       }
      }
     }
@@ -1152,14 +1152,14 @@
    },
    "files": {
     "high": {
-     "url": "deck-short.high.7ef866a4.glb",
-     "bytes": 285060,
-     "triangles": 21487
+     "url": "deck-short.high.2a42b0ee.glb",
+     "bytes": 348908,
+     "triangles": 23243
     },
     "low": {
-     "url": "deck-short.low.26f5fba6.glb",
-     "bytes": 123976,
-     "triangles": 8265
+     "url": "deck-short.low.7ef6d2e5.glb",
+     "bytes": 182616,
+     "triangles": 10269
     }
    },
    "light": [
@@ -1169,28 +1169,28 @@
        "bow"
       ]
      },
-     "range": 3.271,
+     "range": 3.291,
      "files": {
       "high": {
-       "url": "deck-short.bow.light.2eab3e99.webp",
-       "bytes": 60460
+       "url": "deck-short.bow.light.c094779f.webp",
+       "bytes": 50188
       },
       "low": {
-       "url": "deck-short.bow.light.low.84d8a342.webp",
-       "bytes": 24798
+       "url": "deck-short.bow.light.low.a76546ec.webp",
+       "bytes": 16488
       }
      }
     },
     {
-     "range": 3.281,
+     "range": 3.299,
      "files": {
       "high": {
-       "url": "deck-short.console.light.cb83f513.webp",
-       "bytes": 64522
+       "url": "deck-short.console.light.a064c97b.webp",
+       "bytes": 51534
       },
       "low": {
-       "url": "deck-short.console.light.low.28f774fd.webp",
-       "bytes": 26980
+       "url": "deck-short.console.light.low.09f39dac.webp",
+       "bytes": 16398
       }
      }
     }
@@ -1208,27 +1208,27 @@
    },
    "files": {
     "high": {
-     "url": "deck-full.high.0a1af2a8.glb",
-     "bytes": 411624,
-     "triangles": 26753
+     "url": "deck-full.high.43ba78f9.glb",
+     "bytes": 501864,
+     "triangles": 29764
     },
     "low": {
-     "url": "deck-full.low.acc19e90.glb",
-     "bytes": 201548,
-     "triangles": 12418
+     "url": "deck-full.low.b83a6ff0.glb",
+     "bytes": 277600,
+     "triangles": 13640
     }
    },
    "light": [
     {
-     "range": 3.227,
+     "range": 3.217,
      "files": {
       "high": {
-       "url": "deck-full.console-full.light.dc2c3b8a.webp",
-       "bytes": 92058
+       "url": "deck-full.console-full.light.41590735.webp",
+       "bytes": 81024
       },
       "low": {
-       "url": "deck-full.console-full.light.low.1bcbbb44.webp",
-       "bytes": 41492
+       "url": "deck-full.console-full.light.low.e1795eba.webp",
+       "bytes": 22724
       }
      }
     }
@@ -1243,14 +1243,14 @@
    },
    "files": {
     "high": {
-     "url": "cover-bow.high.8100bb8f.glb",
-     "bytes": 886036,
-     "triangles": 54078
+     "url": "cover-bow.high.ce9c03dc.glb",
+     "bytes": 998912,
+     "triangles": 61122
     },
     "low": {
-     "url": "cover-bow.low.a20c3d06.glb",
-     "bytes": 327436,
-     "triangles": 18081
+     "url": "cover-bow.low.84f27475.glb",
+     "bytes": 394712,
+     "triangles": 20007
     }
    },
    "light": [
@@ -1258,12 +1258,12 @@
      "range": 3.855,
      "files": {
       "high": {
-       "url": "cover-bow.bow.light.7c9c9798.webp",
-       "bytes": 84330
+       "url": "cover-bow.bow.light.545b0209.webp",
+       "bytes": 66984
       },
       "low": {
-       "url": "cover-bow.bow.light.low.146bad44.webp",
-       "bytes": 34638
+       "url": "cover-bow.bow.light.low.ae63d428.webp",
+       "bytes": 25522
       }
      }
     }
@@ -1278,14 +1278,14 @@
    },
    "files": {
     "high": {
-     "url": "seats-console.high.307c291c.glb",
-     "bytes": 982484,
-     "triangles": 51308
+     "url": "seats-console.high.fa960737.glb",
+     "bytes": 1382248,
+     "triangles": 80050
     },
     "low": {
-     "url": "seats-console.low.46a60dfc.glb",
-     "bytes": 409388,
-     "triangles": 24281
+     "url": "seats-console.low.449a11c9.glb",
+     "bytes": 565728,
+     "triangles": 33715
     }
    },
    "light": [
@@ -1298,25 +1298,25 @@
      "range": 3.799,
      "files": {
       "high": {
-       "url": "seats-console.bow.light.ba2e2745.webp",
-       "bytes": 107940
+       "url": "seats-console.bow.light.2f755714.webp",
+       "bytes": 110414
       },
       "low": {
-       "url": "seats-console.bow.light.low.d57dd14c.webp",
-       "bytes": 37702
+       "url": "seats-console.bow.light.low.05e7cd19.webp",
+       "bytes": 34462
       }
      }
     },
     {
-     "range": 3.814,
+     "range": 3.812,
      "files": {
       "high": {
-       "url": "seats-console.console.light.de30d72f.webp",
-       "bytes": 107652
+       "url": "seats-console.console.light.c4c835f3.webp",
+       "bytes": 112078
       },
       "low": {
-       "url": "seats-console.console.light.low.70f004b5.webp",
-       "bytes": 38174
+       "url": "seats-console.console.light.low.ac6e70e9.webp",
+       "bytes": 35276
       }
      }
     }
@@ -1334,14 +1334,14 @@
    },
    "files": {
     "high": {
-     "url": "rigging-suzuki60-console.high.c76ab0aa.glb",
-     "bytes": 556344,
-     "triangles": 50640
+     "url": "rigging-suzuki60-console.high.41851fed.glb",
+     "bytes": 612144,
+     "triangles": 52337
     },
     "low": {
-     "url": "rigging-suzuki60-console.low.0ce6fba4.glb",
-     "bytes": 215236,
-     "triangles": 19286
+     "url": "rigging-suzuki60-console.low.75573217.glb",
+     "bytes": 286860,
+     "triangles": 18145
     }
    }
   },
@@ -1357,14 +1357,14 @@
    },
    "files": {
     "high": {
-     "url": "rigging-tohatsu50-console.high.0093e3ba.glb",
-     "bytes": 530248,
-     "triangles": 53725
+     "url": "rigging-tohatsu50-console.high.06b94c0a.glb",
+     "bytes": 656540,
+     "triangles": 55306
     },
     "low": {
-     "url": "rigging-tohatsu50-console.low.046f3e0e.glb",
-     "bytes": 197512,
-     "triangles": 19303
+     "url": "rigging-tohatsu50-console.low.0ece6bb0.glb",
+     "bytes": 301752,
+     "triangles": 18653
     }
    }
   },
@@ -1377,27 +1377,27 @@
    },
    "files": {
     "high": {
-     "url": "cover-storage.high.afb2414b.glb",
-     "bytes": 1980560,
-     "triangles": 122897
+     "url": "cover-storage.high.f74871d6.glb",
+     "bytes": 2223360,
+     "triangles": 145041
     },
     "low": {
-     "url": "cover-storage.low.4a7b9e7f.glb",
-     "bytes": 806068,
-     "triangles": 49545
+     "url": "cover-storage.low.b6c024b3.glb",
+     "bytes": 887868,
+     "triangles": 60810
     }
    },
    "light": [
     {
-     "range": 3.871,
+     "range": 3.873,
      "files": {
       "high": {
-       "url": "cover-storage.storage.light.aba236ad.webp",
-       "bytes": 74942
+       "url": "cover-storage.storage.light.97f6646c.webp",
+       "bytes": 72032
       },
       "low": {
-       "url": "cover-storage.storage.light.low.439bde86.webp",
-       "bytes": 31000
+       "url": "cover-storage.storage.light.low.dd1fe955.webp",
+       "bytes": 25488
       }
      }
     }
@@ -1418,14 +1418,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "jet.high.4f1bc4e2.glb",
-     "bytes": 142148,
-     "triangles": 9515
+     "url": "jet.high.eb719a84.glb",
+     "bytes": 192492,
+     "triangles": 9781
     },
     "low": {
-     "url": "jet.low.3d79378d.glb",
-     "bytes": 69452,
-     "triangles": 4268
+     "url": "jet.low.fa68baa6.glb",
+     "bytes": 107508,
+     "triangles": 4248
     }
    }
   },
@@ -1447,14 +1447,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "jet-tiller.high.e501558d.glb",
-     "bytes": 205184,
-     "triangles": 13141
+     "url": "jet-tiller.high.46f42698.glb",
+     "bytes": 247432,
+     "triangles": 11490
     },
     "low": {
-     "url": "jet-tiller.low.74971130.glb",
-     "bytes": 88300,
-     "triangles": 4682
+     "url": "jet-tiller.low.9737aa6f.glb",
+     "bytes": 100592,
+     "triangles": 4561
     }
    }
   },
@@ -1472,14 +1472,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-tohatsu50.high.081fb785.glb",
-     "bytes": 1124344,
-     "triangles": 95624
+     "url": "motor-tohatsu50.high.0e01d8b9.glb",
+     "bytes": 1323392,
+     "triangles": 92767
     },
     "low": {
-     "url": "motor-tohatsu50.low.3e78d653.glb",
-     "bytes": 420708,
-     "triangles": 28815
+     "url": "motor-tohatsu50.low.06ed95f4.glb",
+     "bytes": 598856,
+     "triangles": 28675
     }
    }
   },
@@ -1500,14 +1500,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-tohatsu50-tiller.high.11a92b45.glb",
-     "bytes": 295240,
-     "triangles": 27969
+     "url": "motor-tohatsu50-tiller.high.d5cb4f67.glb",
+     "bytes": 337524,
+     "triangles": 26303
     },
     "low": {
-     "url": "motor-tohatsu50-tiller.low.6cd9d3fd.glb",
-     "bytes": 118688,
-     "triangles": 9695
+     "url": "motor-tohatsu50-tiller.low.3c0d4999.glb",
+     "bytes": 169996,
+     "triangles": 10360
     }
    }
   },
@@ -1524,14 +1524,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-tohatsu50-console.high.d33046ca.glb",
-     "bytes": 288908,
-     "triangles": 22671
+     "url": "motor-tohatsu50-console.high.ed83121a.glb",
+     "bytes": 399352,
+     "triangles": 27202
     },
     "low": {
-     "url": "motor-tohatsu50-console.low.99d7e1b3.glb",
-     "bytes": 114912,
-     "triangles": 7379
+     "url": "motor-tohatsu50-console.low.553214c1.glb",
+     "bytes": 156792,
+     "triangles": 8283
     }
    }
   },
@@ -1555,14 +1555,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "start-pull.high.70b89499.glb",
-     "bytes": 4600,
-     "triangles": 162
+     "url": "start-pull.high.286a958c.glb",
+     "bytes": 5860,
+     "triangles": 356
     },
     "low": {
-     "url": "start-pull.low.79095ad3.glb",
-     "bytes": 3588,
-     "triangles": 36
+     "url": "start-pull.low.c7456015.glb",
+     "bytes": 4180,
+     "triangles": 104
     }
    }
   },
@@ -1586,14 +1586,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "start-electric.high.40e17117.glb",
-     "bytes": 17924,
-     "triangles": 1447
+     "url": "start-electric.high.0390ed11.glb",
+     "bytes": 17916,
+     "triangles": 1469
     },
     "low": {
-     "url": "start-electric.low.24337444.glb",
-     "bytes": 7456,
-     "triangles": 347
+     "url": "start-electric.low.a908567c.glb",
+     "bytes": 8580,
+     "triangles": 458
     }
    }
   },
@@ -1611,14 +1611,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "muffler-box.high.c9f901cc.glb",
-     "bytes": 416184,
-     "triangles": 32034
+     "url": "muffler-box.high.fbe99b38.glb",
+     "bytes": 442664,
+     "triangles": 29215
     },
     "low": {
-     "url": "muffler-box.low.ffa90431.glb",
-     "bytes": 86204,
-     "triangles": 5456
+     "url": "muffler-box.low.e8d3ceff.glb",
+     "bytes": 132884,
+     "triangles": 7646
     }
    }
   },
@@ -1639,14 +1639,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "volute-tohatsu50.high.b59d90e2.glb",
-     "bytes": 93908,
-     "triangles": 10804
+     "url": "volute-tohatsu50.high.93dc6a94.glb",
+     "bytes": 184156,
+     "triangles": 12202
     },
     "low": {
-     "url": "volute-tohatsu50.low.00e7c5d2.glb",
-     "bytes": 45096,
-     "triangles": 2234
+     "url": "volute-tohatsu50.low.1c6575f7.glb",
+     "bytes": 84712,
+     "triangles": 4843
     }
    }
   },
@@ -1660,14 +1660,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "muffler-carbon.high.69009b74.glb",
-     "bytes": 673680,
-     "triangles": 29604
+     "url": "muffler-carbon.high.ae3a6832.glb",
+     "bytes": 708392,
+     "triangles": 31155
     },
     "low": {
-     "url": "muffler-carbon.low.b10ef51a.glb",
-     "bytes": 246824,
-     "triangles": 10205
+     "url": "muffler-carbon.low.35848dcf.glb",
+     "bytes": 269724,
+     "triangles": 9599
     }
    }
   },
@@ -1685,14 +1685,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-suzuki60.high.9ecb7755.glb",
-     "bytes": 584292,
-     "triangles": 38836
+     "url": "motor-suzuki60.high.180d38a4.glb",
+     "bytes": 834752,
+     "triangles": 37388
     },
     "low": {
-     "url": "motor-suzuki60.low.6972dfb6.glb",
-     "bytes": 239568,
-     "triangles": 12598
+     "url": "motor-suzuki60.low.c40a4887.glb",
+     "bytes": 360332,
+     "triangles": 15516
     }
    }
   },
@@ -1713,14 +1713,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-suzuki60-tiller.high.b89630bb.glb",
-     "bytes": 549980,
-     "triangles": 49687
+     "url": "motor-suzuki60-tiller.high.1d14a111.glb",
+     "bytes": 775048,
+     "triangles": 47679
     },
     "low": {
-     "url": "motor-suzuki60-tiller.low.6e977402.glb",
-     "bytes": 212672,
-     "triangles": 16428
+     "url": "motor-suzuki60-tiller.low.6b06b6a5.glb",
+     "bytes": 331288,
+     "triangles": 17230
     }
    }
   },
@@ -1741,14 +1741,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-suzuki60-benches.high.1c22cc2d.glb",
-     "bytes": 340004,
-     "triangles": 31112
+     "url": "motor-suzuki60-benches.high.9928829c.glb",
+     "bytes": 384784,
+     "triangles": 32063
     },
     "low": {
-     "url": "motor-suzuki60-benches.low.40b5ccb6.glb",
-     "bytes": 139832,
-     "triangles": 11172
+     "url": "motor-suzuki60-benches.low.45fb9ce1.glb",
+     "bytes": 179920,
+     "triangles": 11350
     }
    }
   },
@@ -1766,14 +1766,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-suzuki60-adjustable.high.ab133ef7.glb",
-     "bytes": 293168,
-     "triangles": 24267
+     "url": "motor-suzuki60-adjustable.high.54632dac.glb",
+     "bytes": 330468,
+     "triangles": 25934
     },
     "low": {
-     "url": "motor-suzuki60-adjustable.low.90f01257.glb",
-     "bytes": 113992,
-     "triangles": 8227
+     "url": "motor-suzuki60-adjustable.low.c579e12a.glb",
+     "bytes": 179900,
+     "triangles": 8413
     }
    }
   },
@@ -1790,14 +1790,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-suzuki60-pedestal.high.1255cbb9.glb",
-     "bytes": 51356,
-     "triangles": 4358
+     "url": "motor-suzuki60-pedestal.high.e532e19e.glb",
+     "bytes": 48428,
+     "triangles": 3926
     },
     "low": {
-     "url": "motor-suzuki60-pedestal.low.d25d740f.glb",
-     "bytes": 27652,
-     "triangles": 1848
+     "url": "motor-suzuki60-pedestal.low.54aa8a6d.glb",
+     "bytes": 28012,
+     "triangles": 1926
     }
    }
   },
@@ -1814,14 +1814,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-suzuki60-console.high.a80ff231.glb",
-     "bytes": 204908,
-     "triangles": 13409
+     "url": "motor-suzuki60-console.high.8c5b5164.glb",
+     "bytes": 253336,
+     "triangles": 15748
     },
     "low": {
-     "url": "motor-suzuki60-console.low.8fb90f50.glb",
-     "bytes": 91592,
-     "triangles": 5338
+     "url": "motor-suzuki60-console.low.9083fc53.glb",
+     "bytes": 108960,
+     "triangles": 5920
     }
    }
   },
@@ -1839,14 +1839,14 @@
    "frame": "motor",
    "files": {
     "high": {
-     "url": "motor-mercury40.high.a751d170.glb",
-     "bytes": 1498956,
-     "triangles": 138423
+     "url": "motor-mercury40.high.19112188.glb",
+     "bytes": 1945444,
+     "triangles": 131403
     },
     "low": {
-     "url": "motor-mercury40.low.c9c3b39c.glb",
-     "bytes": 604752,
-     "triangles": 50631
+     "url": "motor-mercury40.low.bcc4d21b.glb",
+     "bytes": 903912,
+     "triangles": 52721
     }
    }
   }
