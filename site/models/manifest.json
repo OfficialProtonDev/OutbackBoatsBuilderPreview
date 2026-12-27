@@ -1,0 +1,1854 @@
+{
+ "schema": 1,
+ "boat": "extreme-47",
+ "build": "2026-12-26",
+ "standIn": false,
+ "bounds": {
+  "min": [
+   -0.979,
+   -0.138,
+   -4.587
+  ],
+  "max": [
+   0.978,
+   1.35,
+   0.75
+  ]
+ },
+ "slots": {
+  "hull_colour": {
+   "option": "colour",
+   "values": {
+    "red": "#D94939",
+    "blue": "#24478B",
+    "yellow": "#F0B80C"
+   }
+  },
+  "hull_edge": {
+   "option": "colour",
+   "values": {
+    "red": "#E2928A",
+    "blue": "#7E91B7",
+    "yellow": "#EECF71"
+   }
+  },
+  "hull_decal": {
+   "option": "colour",
+   "values": {
+    "red": "#848189",
+    "blue": "#7B818C",
+    "yellow": "#3A3535"
+   }
+  }
+ },
+ "poses": [
+  {
+   "when": {
+    "motor": [
+     "mercury40"
+    ]
+   },
+   "matrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0.996492863,
+    0.083677836,
+    0,
+    0,
+    -0.083677836,
+    0.996492863,
+    0,
+    0,
+    0.589999974,
+    -0.514999986,
+    1
+   ]
+  },
+  {
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "seating": [
+     "pedestal",
+     "console"
+    ]
+   },
+   "matrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0.993571877,
+    0.113203213,
+    0,
+    0,
+    -0.113203213,
+    0.993571877,
+    0,
+    0,
+    0.529999971,
+    -0.531000018,
+    1
+   ]
+  },
+  {
+   "matrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0.994056344,
+    0.108866878,
+    0,
+    0,
+    -0.108866878,
+    0.994056344,
+    0,
+    0,
+    0.509000003,
+    -0.535000026,
+    1
+   ]
+  }
+ ],
+ "modules": [
+  {
+   "id": "hull",
+   "files": {
+    "high": {
+     "url": "hull.high.05504600.glb",
+     "bytes": 3782820,
+     "triangles": 252630
+    },
+    "low": {
+     "url": "hull.low.124b1568.glb",
+     "bytes": 1186752,
+     "triangles": 85547
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "cover": [
+       "storage"
+      ]
+     },
+     "range": 1.82,
+     "files": {
+      "high": {
+       "url": "hull.storage.light.ff31e1b9.webp",
+       "bytes": 195428
+      },
+      "low": {
+       "url": "hull.storage.light.low.264c1439.webp",
+       "bytes": 67664
+      }
+     }
+    },
+    {
+     "when": {
+      "cover": [
+       "bow"
+      ]
+     },
+     "range": 3.521,
+     "files": {
+      "high": {
+       "url": "hull.bow.light.09d933dd.webp",
+       "bytes": 366052
+      },
+      "low": {
+       "url": "hull.bow.light.low.0789f657.webp",
+       "bytes": 148248
+      }
+     }
+    },
+    {
+     "when": {
+      "steering": [
+       "console"
+      ],
+      "deck": [
+       "full"
+      ]
+     },
+     "range": 3.609,
+     "files": {
+      "high": {
+       "url": "hull.console-full.light.67440622.webp",
+       "bytes": 387448
+      },
+      "low": {
+       "url": "hull.console-full.light.low.85c77fae.webp",
+       "bytes": 155250
+      }
+     }
+    },
+    {
+     "when": {
+      "steering": [
+       "console"
+      ]
+     },
+     "range": 3.609,
+     "files": {
+      "high": {
+       "url": "hull.console.light.10d9588c.webp",
+       "bytes": 389368
+      },
+      "low": {
+       "url": "hull.console.light.low.c28eabd7.webp",
+       "bytes": 155808
+      }
+     }
+    },
+    {
+     "when": {
+      "seating": [
+       "pedestal"
+      ]
+     },
+     "range": 3.629,
+     "files": {
+      "high": {
+       "url": "hull.pedestal.light.f63f798d.webp",
+       "bytes": 386340
+      },
+      "low": {
+       "url": "hull.pedestal.light.low.a6369321.webp",
+       "bytes": 156138
+      }
+     }
+    },
+    {
+     "range": 3.631,
+     "files": {
+      "high": {
+       "url": "hull.benches.light.1d07900e.webp",
+       "bytes": 393724
+      },
+      "low": {
+       "url": "hull.benches.light.low.5941e167.webp",
+       "bytes": 156658
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hull-side",
+   "when": {
+    "seating": [
+     "benches",
+     "console"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "hull-side.high.0357ad05.glb",
+     "bytes": 166236,
+     "triangles": 6140
+    },
+    "low": {
+     "url": "hull-side.low.7bd8c40e.glb",
+     "bytes": 62612,
+     "triangles": 2170
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "cover": [
+       "storage"
+      ]
+     },
+     "range": 0.3,
+     "files": {
+      "high": {
+       "url": "hull-side.storage.light.a023edcb.webp",
+       "bytes": 52508
+      },
+      "low": {
+       "url": "hull-side.storage.light.low.88e8e867.webp",
+       "bytes": 13548
+      }
+     }
+    },
+    {
+     "when": {
+      "cover": [
+       "bow"
+      ]
+     },
+     "range": 3.285,
+     "files": {
+      "high": {
+       "url": "hull-side.bow.light.e806f7a4.webp",
+       "bytes": 51660
+      },
+      "low": {
+       "url": "hull-side.bow.light.low.8a59721d.webp",
+       "bytes": 19654
+      }
+     }
+    },
+    {
+     "when": {
+      "steering": [
+       "console"
+      ],
+      "deck": [
+       "full"
+      ]
+     },
+     "range": 3.5,
+     "files": {
+      "high": {
+       "url": "hull-side.console-full.light.62cc57b2.webp",
+       "bytes": 53448
+      },
+      "low": {
+       "url": "hull-side.console-full.light.low.4bdba045.webp",
+       "bytes": 20886
+      }
+     }
+    },
+    {
+     "when": {
+      "steering": [
+       "console"
+      ]
+     },
+     "range": 3.5,
+     "files": {
+      "high": {
+       "url": "hull-side.console.light.d981f8af.webp",
+       "bytes": 55226
+      },
+      "low": {
+       "url": "hull-side.console.light.low.10d0c304.webp",
+       "bytes": 21624
+      }
+     }
+    },
+    {
+     "range": 3.506,
+     "files": {
+      "high": {
+       "url": "hull-side.benches.light.4e35e527.webp",
+       "bytes": 57360
+      },
+      "low": {
+       "url": "hull-side.benches.light.low.dfb066a5.webp",
+       "bytes": 22010
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hull-side-pedestal",
+   "when": {
+    "seating": [
+     "pedestal"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "hull-side-pedestal.high.30f4f296.glb",
+     "bytes": 232220,
+     "triangles": 15693
+    },
+    "low": {
+     "url": "hull-side-pedestal.low.c71b80f4.glb",
+     "bytes": 97648,
+     "triangles": 4731
+    }
+   },
+   "light": [
+    {
+     "range": 3.502,
+     "files": {
+      "high": {
+       "url": "hull-side-pedestal.pedestal.light.cf788e9b.webp",
+       "bytes": 55414
+      },
+      "low": {
+       "url": "hull-side-pedestal.pedestal.light.low.b14eb3d2.webp",
+       "bytes": 25484
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "interior-tiller",
+   "when": {
+    "steering": [
+     "tiller"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "interior-tiller.high.74a66dd1.glb",
+     "bytes": 358876,
+     "triangles": 30953
+    },
+    "low": {
+     "url": "interior-tiller.low.7534b411.glb",
+     "bytes": 193828,
+     "triangles": 13107
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "cover": [
+       "storage"
+      ]
+     },
+     "range": 0.3,
+     "files": {
+      "high": {
+       "url": "interior-tiller.storage.light.546a858e.webp",
+       "bytes": 65522
+      },
+      "low": {
+       "url": "interior-tiller.storage.light.low.0d5c734a.webp",
+       "bytes": 6548
+      }
+     }
+    },
+    {
+     "when": {
+      "seating": [
+       "pedestal"
+      ]
+     },
+     "range": 3.5,
+     "files": {
+      "high": {
+       "url": "interior-tiller.pedestal.light.419c5605.webp",
+       "bytes": 59508
+      },
+      "low": {
+       "url": "interior-tiller.pedestal.light.low.18364a35.webp",
+       "bytes": 14936
+      }
+     }
+    },
+    {
+     "range": 3.508,
+     "files": {
+      "high": {
+       "url": "interior-tiller.benches.light.1a71b121.webp",
+       "bytes": 62590
+      },
+      "low": {
+       "url": "interior-tiller.benches.light.low.ab5fb103.webp",
+       "bytes": 15570
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuel-tiller",
+   "when": [
+    {
+     "steering": [
+      "tiller"
+     ],
+     "motor": [
+      "tohatsu50",
+      "suzuki60"
+     ]
+    }
+   ],
+   "files": {
+    "high": {
+     "url": "fuel-tiller.high.e17a5bb1.glb",
+     "bytes": 55896,
+     "triangles": 4775
+    },
+    "low": {
+     "url": "fuel-tiller.low.562956bf.glb",
+     "bytes": 28772,
+     "triangles": 1706
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "cover": [
+       "storage"
+      ]
+     },
+     "range": 0.3,
+     "files": {
+      "high": {
+       "url": "fuel-tiller.storage.light.9cd94bc8.webp",
+       "bytes": 13074
+      },
+      "low": {
+       "url": "fuel-tiller.storage.light.low.e83c49f3.webp",
+       "bytes": 8476
+      }
+     }
+    },
+    {
+     "range": 3.27,
+     "files": {
+      "high": {
+       "url": "fuel-tiller.benches.light.a27dd494.webp",
+       "bytes": 18840
+      },
+      "low": {
+       "url": "fuel-tiller.benches.light.low.f3aae3b8.webp",
+       "bytes": 9590
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "seats-benches",
+   "when": {
+    "seating": [
+     "benches"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "seats-benches.high.7e3466d3.glb",
+     "bytes": 315468,
+     "triangles": 17665
+    },
+    "low": {
+     "url": "seats-benches.low.d52be602.glb",
+     "bytes": 135772,
+     "triangles": 6598
+    }
+   },
+   "light": [
+    {
+     "range": 3.654,
+     "files": {
+      "high": {
+       "url": "seats-benches.benches.light.0f96e0d9.webp",
+       "bytes": 55830
+      },
+      "low": {
+       "url": "seats-benches.benches.light.low.1c791502.webp",
+       "bytes": 27156
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "bench-front",
+   "when": {
+    "seating": [
+     "benches"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "bench-front.high.08645681.glb",
+     "bytes": 113128,
+     "triangles": 4327
+    },
+    "low": {
+     "url": "bench-front.low.39d7bf24.glb",
+     "bytes": 61712,
+     "triangles": 1795
+    }
+   },
+   "light": [
+    {
+     "range": 3.764,
+     "files": {
+      "high": {
+       "url": "bench-front.benches.light.ea8691e3.webp",
+       "bytes": 18030
+      },
+      "low": {
+       "url": "bench-front.benches.light.low.9cc7c6f1.webp",
+       "bytes": 13018
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "transom-standard",
+   "when": [
+    {
+     "motor": [
+      "tohatsu50"
+     ],
+     "cover": [
+      "none",
+      "bow"
+     ]
+    },
+    {
+     "motor": [
+      "suzuki60"
+     ],
+     "seating": [
+      "benches"
+     ],
+     "cover": [
+      "none",
+      "bow"
+     ]
+    }
+   ],
+   "files": {
+    "high": {
+     "url": "transom-standard.high.a9bec4f8.glb",
+     "bytes": 47724,
+     "triangles": 1306
+    },
+    "low": {
+     "url": "transom-standard.low.a0672347.glb",
+     "bytes": 20884,
+     "triangles": 534
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "steering": [
+       "console"
+      ]
+     },
+     "range": 3.412,
+     "files": {
+      "high": {
+       "url": "transom-standard.console-tohatsu.light.90c7684b.webp",
+       "bytes": 30636
+      },
+      "low": {
+       "url": "transom-standard.console-tohatsu.light.low.0b862b1f.webp",
+       "bytes": 11106
+      }
+     }
+    },
+    {
+     "range": 3.387,
+     "files": {
+      "high": {
+       "url": "transom-standard.benches.light.da7accf9.webp",
+       "bytes": 29716
+      },
+      "low": {
+       "url": "transom-standard.benches.light.low.3932205c.webp",
+       "bytes": 11076
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "transom-cut",
+   "when": [
+    {
+     "motor": [
+      "suzuki60"
+     ],
+     "seating": [
+      "pedestal",
+      "console"
+     ]
+    },
+    {
+     "motor": [
+      "mercury40"
+     ]
+    },
+    {
+     "cover": [
+      "storage"
+     ]
+    }
+   ],
+   "files": {
+    "high": {
+     "url": "transom-cut.high.34f9355d.glb",
+     "bytes": 144544,
+     "triangles": 7420
+    },
+    "low": {
+     "url": "transom-cut.low.9f271591.glb",
+     "bytes": 67560,
+     "triangles": 2635
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "cover": [
+       "storage"
+      ]
+     },
+     "range": 2.125,
+     "files": {
+      "high": {
+       "url": "transom-cut.storage.light.ae8f1f03.webp",
+       "bytes": 45934
+      },
+      "low": {
+       "url": "transom-cut.storage.light.low.9716da98.webp",
+       "bytes": 20378
+      }
+     }
+    },
+    {
+     "when": {
+      "steering": [
+       "console"
+      ]
+     },
+     "range": 3.496,
+     "files": {
+      "high": {
+       "url": "transom-cut.console.light.0bddb283.webp",
+       "bytes": 49684
+      },
+      "low": {
+       "url": "transom-cut.console.light.low.5bf28664.webp",
+       "bytes": 22702
+      }
+     }
+    },
+    {
+     "range": 3.205,
+     "files": {
+      "high": {
+       "url": "transom-cut.pedestal.light.a5291fb7.webp",
+       "bytes": 53216
+      },
+      "low": {
+       "url": "transom-cut.pedestal.light.low.ebf74792.webp",
+       "bytes": 23916
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "bracket-two-piece",
+   "when": [
+    {
+     "motor": [
+      "suzuki60"
+     ],
+     "seating": [
+      "console"
+     ]
+    },
+    {
+     "motor": [
+      "mercury40"
+     ]
+    },
+    {
+     "cover": [
+      "storage"
+     ]
+    }
+   ],
+   "files": {
+    "high": {
+     "url": "bracket-two-piece.high.b54bdafc.glb",
+     "bytes": 111964,
+     "triangles": 8598
+    },
+    "low": {
+     "url": "bracket-two-piece.low.81167bf1.glb",
+     "bytes": 34728,
+     "triangles": 2442
+    }
+   }
+  },
+  {
+   "id": "mount-tohatsu50",
+   "when": {
+    "motor": [
+     "tohatsu50"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "mount-tohatsu50.high.3bef7941.glb",
+     "bytes": 142572,
+     "triangles": 8640
+    },
+    "low": {
+     "url": "mount-tohatsu50.low.4baeb1df.glb",
+     "bytes": 57492,
+     "triangles": 2882
+    }
+   }
+  },
+  {
+   "id": "fuel-tohatsu50-tiller",
+   "when": {
+    "motor": [
+     "tohatsu50"
+    ],
+    "steering": [
+     "tiller"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "fuel-tohatsu50-tiller.high.305bbdb3.glb",
+     "bytes": 29564,
+     "triangles": 2940
+    },
+    "low": {
+     "url": "fuel-tohatsu50-tiller.low.26477f18.glb",
+     "bytes": 19224,
+     "triangles": 1237
+    }
+   }
+  },
+  {
+   "id": "battery-tiller",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "seating": [
+     "benches"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "battery-tiller.high.12c4842c.glb",
+     "bytes": 192780,
+     "triangles": 13646
+    },
+    "low": {
+     "url": "battery-tiller.low.fe91e19d.glb",
+     "bytes": 92600,
+     "triangles": 5689
+    }
+   }
+  },
+  {
+   "id": "mount-adjustable",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "seating": [
+     "pedestal",
+     "console"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "mount-adjustable.high.5fea973d.glb",
+     "bytes": 168572,
+     "triangles": 13044
+    },
+    "low": {
+     "url": "mount-adjustable.low.6d9ef47e.glb",
+     "bytes": 79504,
+     "triangles": 4927
+    }
+   }
+  },
+  {
+   "id": "battery-hung",
+   "when": [
+    {
+     "motor": [
+      "suzuki60"
+     ],
+     "seating": [
+      "pedestal",
+      "console"
+     ]
+    },
+    {
+     "motor": [
+      "mercury40"
+     ],
+     "cover": [
+      "none",
+      "bow"
+     ]
+    }
+   ],
+   "files": {
+    "high": {
+     "url": "battery-hung.high.32193626.glb",
+     "bytes": 218512,
+     "triangles": 12623
+    },
+    "low": {
+     "url": "battery-hung.low.3ef81aed.glb",
+     "bytes": 94260,
+     "triangles": 4589
+    }
+   }
+  },
+  {
+   "id": "rigging-suzuki60-pedestal",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "seating": [
+     "pedestal"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "rigging-suzuki60-pedestal.high.455dfce1.glb",
+     "bytes": 90532,
+     "triangles": 11734
+    },
+    "low": {
+     "url": "rigging-suzuki60-pedestal.low.099b505f.glb",
+     "bytes": 48192,
+     "triangles": 5210
+    }
+   }
+  },
+  {
+   "id": "mount-mercury40",
+   "when": {
+    "motor": [
+     "mercury40"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "mount-mercury40.high.50751229.glb",
+     "bytes": 307404,
+     "triangles": 26255
+    },
+    "low": {
+     "url": "mount-mercury40.low.92478144.glb",
+     "bytes": 124728,
+     "triangles": 9626
+    }
+   }
+  },
+  {
+   "id": "pedestal",
+   "when": {
+    "seating": [
+     "pedestal"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "pedestal.high.836032cb.glb",
+     "bytes": 1091712,
+     "triangles": 64313
+    },
+    "low": {
+     "url": "pedestal.low.41870569.glb",
+     "bytes": 414184,
+     "triangles": 23875
+    }
+   },
+   "light": [
+    {
+     "range": 3.705,
+     "files": {
+      "high": {
+       "url": "pedestal.pedestal.light.7849f65b.webp",
+       "bytes": 114238
+      },
+      "low": {
+       "url": "pedestal.pedestal.light.low.f2c30344.webp",
+       "bytes": 42520
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "seat-inflatable",
+   "when": {
+    "seating": [
+     "pedestal"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "seat-inflatable.high.9f6dfb3a.glb",
+     "bytes": 293272,
+     "triangles": 21836
+    },
+    "low": {
+     "url": "seat-inflatable.low.15b08461.glb",
+     "bytes": 114708,
+     "triangles": 7661
+    }
+   },
+   "light": [
+    {
+     "range": 3.738,
+     "files": {
+      "high": {
+       "url": "seat-inflatable.pedestal.light.c854f184.webp",
+       "bytes": 43502
+      },
+      "low": {
+       "url": "seat-inflatable.pedestal.light.low.c97162a4.webp",
+       "bytes": 17472
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "console",
+   "when": {
+    "steering": [
+     "console"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "console.high.91ba9747.glb",
+     "bytes": 1006968,
+     "triangles": 77545
+    },
+    "low": {
+     "url": "console.low.9c831d22.glb",
+     "bytes": 461932,
+     "triangles": 28387
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "cover": [
+       "bow"
+      ]
+     },
+     "range": 3.361,
+     "files": {
+      "high": {
+       "url": "console.bow.light.946b48fd.webp",
+       "bytes": 114922
+      },
+      "low": {
+       "url": "console.bow.light.low.9635ac6b.webp",
+       "bytes": 44426
+      }
+     }
+    },
+    {
+     "range": 3.789,
+     "files": {
+      "high": {
+       "url": "console.console.light.f4afef71.webp",
+       "bytes": 115896
+      },
+      "low": {
+       "url": "console.console.light.low.8818d6b6.webp",
+       "bytes": 45874
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "deck-console",
+   "when": {
+    "steering": [
+     "console"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "deck-console.high.3e043cbe.glb",
+     "bytes": 245076,
+     "triangles": 13624
+    },
+    "low": {
+     "url": "deck-console.low.0b80bb79.glb",
+     "bytes": 100820,
+     "triangles": 5087
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "cover": [
+       "bow"
+      ]
+     },
+     "range": 2.66,
+     "files": {
+      "high": {
+       "url": "deck-console.bow.light.1998207f.webp",
+       "bytes": 73958
+      },
+      "low": {
+       "url": "deck-console.bow.light.low.4ce64d43.webp",
+       "bytes": 30128
+      }
+     }
+    },
+    {
+     "range": 2.738,
+     "files": {
+      "high": {
+       "url": "deck-console.console.light.f6c16a3e.webp",
+       "bytes": 74914
+      },
+      "low": {
+       "url": "deck-console.console.light.low.3209a4a8.webp",
+       "bytes": 30932
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "deck-short",
+   "when": {
+    "steering": [
+     "console"
+    ],
+    "deck": [
+     "short"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "deck-short.high.7ef866a4.glb",
+     "bytes": 285060,
+     "triangles": 21487
+    },
+    "low": {
+     "url": "deck-short.low.26f5fba6.glb",
+     "bytes": 123976,
+     "triangles": 8265
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "cover": [
+       "bow"
+      ]
+     },
+     "range": 3.271,
+     "files": {
+      "high": {
+       "url": "deck-short.bow.light.2eab3e99.webp",
+       "bytes": 60460
+      },
+      "low": {
+       "url": "deck-short.bow.light.low.84d8a342.webp",
+       "bytes": 24798
+      }
+     }
+    },
+    {
+     "range": 3.281,
+     "files": {
+      "high": {
+       "url": "deck-short.console.light.cb83f513.webp",
+       "bytes": 64522
+      },
+      "low": {
+       "url": "deck-short.console.light.low.28f774fd.webp",
+       "bytes": 26980
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "deck-full",
+   "when": {
+    "steering": [
+     "console"
+    ],
+    "deck": [
+     "full"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "deck-full.high.0a1af2a8.glb",
+     "bytes": 411624,
+     "triangles": 26753
+    },
+    "low": {
+     "url": "deck-full.low.acc19e90.glb",
+     "bytes": 201548,
+     "triangles": 12418
+    }
+   },
+   "light": [
+    {
+     "range": 3.227,
+     "files": {
+      "high": {
+       "url": "deck-full.console-full.light.dc2c3b8a.webp",
+       "bytes": 92058
+      },
+      "low": {
+       "url": "deck-full.console-full.light.low.1bcbbb44.webp",
+       "bytes": 41492
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cover-bow",
+   "when": {
+    "cover": [
+     "bow"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "cover-bow.high.8100bb8f.glb",
+     "bytes": 886036,
+     "triangles": 54078
+    },
+    "low": {
+     "url": "cover-bow.low.a20c3d06.glb",
+     "bytes": 327436,
+     "triangles": 18081
+    }
+   },
+   "light": [
+    {
+     "range": 3.855,
+     "files": {
+      "high": {
+       "url": "cover-bow.bow.light.7c9c9798.webp",
+       "bytes": 84330
+      },
+      "low": {
+       "url": "cover-bow.bow.light.low.146bad44.webp",
+       "bytes": 34638
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "seats-console",
+   "when": {
+    "seating": [
+     "console"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "seats-console.high.307c291c.glb",
+     "bytes": 982484,
+     "triangles": 51308
+    },
+    "low": {
+     "url": "seats-console.low.46a60dfc.glb",
+     "bytes": 409388,
+     "triangles": 24281
+    }
+   },
+   "light": [
+    {
+     "when": {
+      "cover": [
+       "bow"
+      ]
+     },
+     "range": 3.799,
+     "files": {
+      "high": {
+       "url": "seats-console.bow.light.ba2e2745.webp",
+       "bytes": 107940
+      },
+      "low": {
+       "url": "seats-console.bow.light.low.d57dd14c.webp",
+       "bytes": 37702
+      }
+     }
+    },
+    {
+     "range": 3.814,
+     "files": {
+      "high": {
+       "url": "seats-console.console.light.de30d72f.webp",
+       "bytes": 107652
+      },
+      "low": {
+       "url": "seats-console.console.light.low.70f004b5.webp",
+       "bytes": 38174
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "rigging-suzuki60-console",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "steering": [
+     "console"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "rigging-suzuki60-console.high.c76ab0aa.glb",
+     "bytes": 556344,
+     "triangles": 50640
+    },
+    "low": {
+     "url": "rigging-suzuki60-console.low.0ce6fba4.glb",
+     "bytes": 215236,
+     "triangles": 19286
+    }
+   }
+  },
+  {
+   "id": "rigging-tohatsu50-console",
+   "when": {
+    "motor": [
+     "tohatsu50"
+    ],
+    "steering": [
+     "console"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "rigging-tohatsu50-console.high.0093e3ba.glb",
+     "bytes": 530248,
+     "triangles": 53725
+    },
+    "low": {
+     "url": "rigging-tohatsu50-console.low.046f3e0e.glb",
+     "bytes": 197512,
+     "triangles": 19303
+    }
+   }
+  },
+  {
+   "id": "cover-storage",
+   "when": {
+    "cover": [
+     "storage"
+    ]
+   },
+   "files": {
+    "high": {
+     "url": "cover-storage.high.afb2414b.glb",
+     "bytes": 1980560,
+     "triangles": 122897
+    },
+    "low": {
+     "url": "cover-storage.low.4a7b9e7f.glb",
+     "bytes": 806068,
+     "triangles": 49545
+    }
+   },
+   "light": [
+    {
+     "range": 3.871,
+     "files": {
+      "high": {
+       "url": "cover-storage.storage.light.aba236ad.webp",
+       "bytes": 74942
+      },
+      "low": {
+       "url": "cover-storage.storage.light.low.439bde86.webp",
+       "bytes": 31000
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "jet",
+   "when": {
+    "motor": [
+     "tohatsu50",
+     "suzuki60"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "jet.high.4f1bc4e2.glb",
+     "bytes": 142148,
+     "triangles": 9515
+    },
+    "low": {
+     "url": "jet.low.3d79378d.glb",
+     "bytes": 69452,
+     "triangles": 4268
+    }
+   }
+  },
+  {
+   "id": "jet-tiller",
+   "when": {
+    "motor": [
+     "tohatsu50",
+     "suzuki60"
+    ],
+    "steering": [
+     "tiller"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "jet-tiller.high.e501558d.glb",
+     "bytes": 205184,
+     "triangles": 13141
+    },
+    "low": {
+     "url": "jet-tiller.low.74971130.glb",
+     "bytes": 88300,
+     "triangles": 4682
+    }
+   }
+  },
+  {
+   "id": "motor-tohatsu50",
+   "when": {
+    "motor": [
+     "tohatsu50"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-tohatsu50.high.081fb785.glb",
+     "bytes": 1124344,
+     "triangles": 95624
+    },
+    "low": {
+     "url": "motor-tohatsu50.low.3e78d653.glb",
+     "bytes": 420708,
+     "triangles": 28815
+    }
+   }
+  },
+  {
+   "id": "motor-tohatsu50-tiller",
+   "when": {
+    "motor": [
+     "tohatsu50"
+    ],
+    "steering": [
+     "tiller"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-tohatsu50-tiller.high.11a92b45.glb",
+     "bytes": 295240,
+     "triangles": 27969
+    },
+    "low": {
+     "url": "motor-tohatsu50-tiller.low.6cd9d3fd.glb",
+     "bytes": 118688,
+     "triangles": 9695
+    }
+   }
+  },
+  {
+   "id": "motor-tohatsu50-console",
+   "when": {
+    "motor": [
+     "tohatsu50"
+    ],
+    "steering": [
+     "console"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-tohatsu50-console.high.d33046ca.glb",
+     "bytes": 288908,
+     "triangles": 22671
+    },
+    "low": {
+     "url": "motor-tohatsu50-console.low.99d7e1b3.glb",
+     "bytes": 114912,
+     "triangles": 7379
+    }
+   }
+  },
+  {
+   "id": "start-pull",
+   "when": {
+    "motor": [
+     "tohatsu50"
+    ],
+    "steering": [
+     "tiller"
+    ],
+    "start": [
+     "pull"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "start-pull.high.70b89499.glb",
+     "bytes": 4600,
+     "triangles": 162
+    },
+    "low": {
+     "url": "start-pull.low.79095ad3.glb",
+     "bytes": 3588,
+     "triangles": 36
+    }
+   }
+  },
+  {
+   "id": "start-electric",
+   "when": {
+    "motor": [
+     "tohatsu50"
+    ],
+    "steering": [
+     "tiller"
+    ],
+    "start": [
+     "electric"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "start-electric.high.40e17117.glb",
+     "bytes": 17924,
+     "triangles": 1447
+    },
+    "low": {
+     "url": "start-electric.low.24337444.glb",
+     "bytes": 7456,
+     "triangles": 347
+    }
+   }
+  },
+  {
+   "id": "muffler-box",
+   "when": {
+    "muffler": [
+     "box"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "muffler-box.high.c9f901cc.glb",
+     "bytes": 416184,
+     "triangles": 32034
+    },
+    "low": {
+     "url": "muffler-box.low.ffa90431.glb",
+     "bytes": 86204,
+     "triangles": 5456
+    }
+   }
+  },
+  {
+   "id": "volute-tohatsu50",
+   "when": {
+    "motor": [
+     "tohatsu50"
+    ],
+    "muffler": [
+     "none"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "volute-tohatsu50.high.b59d90e2.glb",
+     "bytes": 93908,
+     "triangles": 10804
+    },
+    "low": {
+     "url": "volute-tohatsu50.low.00e7c5d2.glb",
+     "bytes": 45096,
+     "triangles": 2234
+    }
+   }
+  },
+  {
+   "id": "muffler-carbon",
+   "when": {
+    "steering": [
+     "console"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "muffler-carbon.high.69009b74.glb",
+     "bytes": 673680,
+     "triangles": 29604
+    },
+    "low": {
+     "url": "muffler-carbon.low.b10ef51a.glb",
+     "bytes": 246824,
+     "triangles": 10205
+    }
+   }
+  },
+  {
+   "id": "motor-suzuki60",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-suzuki60.high.9ecb7755.glb",
+     "bytes": 584292,
+     "triangles": 38836
+    },
+    "low": {
+     "url": "motor-suzuki60.low.6972dfb6.glb",
+     "bytes": 239568,
+     "triangles": 12598
+    }
+   }
+  },
+  {
+   "id": "motor-suzuki60-tiller",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "steering": [
+     "tiller"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-suzuki60-tiller.high.b89630bb.glb",
+     "bytes": 549980,
+     "triangles": 49687
+    },
+    "low": {
+     "url": "motor-suzuki60-tiller.low.6e977402.glb",
+     "bytes": 212672,
+     "triangles": 16428
+    }
+   }
+  },
+  {
+   "id": "motor-suzuki60-benches",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "seating": [
+     "benches"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-suzuki60-benches.high.1c22cc2d.glb",
+     "bytes": 340004,
+     "triangles": 31112
+    },
+    "low": {
+     "url": "motor-suzuki60-benches.low.40b5ccb6.glb",
+     "bytes": 139832,
+     "triangles": 11172
+    }
+   }
+  },
+  {
+   "id": "motor-suzuki60-adjustable",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "seating": [
+     "pedestal",
+     "console"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-suzuki60-adjustable.high.ab133ef7.glb",
+     "bytes": 293168,
+     "triangles": 24267
+    },
+    "low": {
+     "url": "motor-suzuki60-adjustable.low.90f01257.glb",
+     "bytes": 113992,
+     "triangles": 8227
+    }
+   }
+  },
+  {
+   "id": "motor-suzuki60-pedestal",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "seating": [
+     "pedestal"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-suzuki60-pedestal.high.1255cbb9.glb",
+     "bytes": 51356,
+     "triangles": 4358
+    },
+    "low": {
+     "url": "motor-suzuki60-pedestal.low.d25d740f.glb",
+     "bytes": 27652,
+     "triangles": 1848
+    }
+   }
+  },
+  {
+   "id": "motor-suzuki60-console",
+   "when": {
+    "motor": [
+     "suzuki60"
+    ],
+    "steering": [
+     "console"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-suzuki60-console.high.a80ff231.glb",
+     "bytes": 204908,
+     "triangles": 13409
+    },
+    "low": {
+     "url": "motor-suzuki60-console.low.8fb90f50.glb",
+     "bytes": 91592,
+     "triangles": 5338
+    }
+   }
+  },
+  {
+   "id": "motor-mercury40",
+   "when": {
+    "motor": [
+     "mercury40"
+    ],
+    "cover": [
+     "none",
+     "bow"
+    ]
+   },
+   "frame": "motor",
+   "files": {
+    "high": {
+     "url": "motor-mercury40.high.a751d170.glb",
+     "bytes": 1498956,
+     "triangles": 138423
+    },
+    "low": {
+     "url": "motor-mercury40.low.c9c3b39c.glb",
+     "bytes": 604752,
+     "triangles": 50631
+    }
+   }
+  }
+ ]
+}
