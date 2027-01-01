@@ -153,8 +153,8 @@
     },
     {
      "when": {
-      "cover": [
-       "bow"
+      "windscreen": [
+       "fitted"
       ]
      },
      "range": 3.533,
@@ -303,8 +303,8 @@
     },
     {
      "when": {
-      "cover": [
-       "bow"
+      "windscreen": [
+       "fitted"
       ]
      },
      "range": 3.289,
@@ -700,8 +700,7 @@
       "tohatsu50"
      ],
      "cover": [
-      "none",
-      "bow"
+      "none"
      ]
     },
     {
@@ -712,8 +711,7 @@
       "benches"
      ],
      "cover": [
-      "none",
-      "bow"
+      "none"
      ]
     }
    ],
@@ -892,8 +890,7 @@
      "tohatsu50"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "files": {
@@ -919,8 +916,7 @@
      "tiller"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "files": {
@@ -946,8 +942,7 @@
      "benches"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "files": {
@@ -1004,8 +999,7 @@
       "mercury40"
      ],
      "cover": [
-      "none",
-      "bow"
+      "none"
      ]
     }
    ],
@@ -1052,8 +1046,7 @@
      "mercury40"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "files": {
@@ -1182,8 +1175,8 @@
    "light": [
     {
      "when": {
-      "cover": [
-       "bow"
+      "windscreen": [
+       "fitted"
       ]
      },
      "range": 3.375,
@@ -1235,8 +1228,8 @@
    "light": [
     {
      "when": {
-      "cover": [
-       "bow"
+      "windscreen": [
+       "fitted"
       ]
      },
      "range": 2.68,
@@ -1288,8 +1281,8 @@
    "light": [
     {
      "when": {
-      "cover": [
-       "bow"
+      "windscreen": [
+       "fitted"
       ]
      },
      "range": 3.291,
@@ -1322,8 +1315,8 @@
   {
    "id": "cover-bow",
    "when": {
-    "cover": [
-     "bow"
+    "windscreen": [
+     "fitted"
     ]
    },
    "files": {
@@ -1376,8 +1369,8 @@
    "light": [
     {
      "when": {
-      "cover": [
-       "bow"
+      "windscreen": [
+       "fitted"
       ]
      },
      "range": 3.799,
@@ -1496,8 +1489,7 @@
      "suzuki60"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1525,8 +1517,7 @@
      "tiller"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1550,8 +1541,7 @@
      "tohatsu50"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1578,8 +1568,7 @@
      "tiller"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1633,8 +1622,7 @@
      "pull"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1664,8 +1652,7 @@
      "electric"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1689,8 +1676,7 @@
      "box"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1717,8 +1703,7 @@
      "none"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1763,8 +1748,7 @@
      "suzuki60"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1791,8 +1775,7 @@
      "tiller"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1819,8 +1802,7 @@
      "benches"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
@@ -1917,8 +1899,7 @@
      "mercury40"
     ],
     "cover": [
-     "none",
-     "bow"
+     "none"
     ]
    },
    "frame": "motor",
