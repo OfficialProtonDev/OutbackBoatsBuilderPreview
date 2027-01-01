@@ -173,27 +173,6 @@
      "when": {
       "steering": [
        "console"
-      ],
-      "deck": [
-       "full"
-      ]
-     },
-     "range": 3.617,
-     "files": {
-      "high": {
-       "url": "hull.console-full.light.0b6ed777.webp",
-       "bytes": 315890
-      },
-      "low": {
-       "url": "hull.console-full.light.low.3da3ace6.webp",
-       "bytes": 114190
-      }
-     }
-    },
-    {
-     "when": {
-      "steering": [
-       "console"
       ]
      },
      "range": 3.617,
@@ -205,6 +184,48 @@
       "low": {
        "url": "hull.console.light.low.98d07ef5.webp",
        "bytes": 115916
+      }
+     }
+    },
+    {
+     "when": {
+      "seating": [
+       "pedestal"
+      ],
+      "front": [
+       "bench"
+      ]
+     },
+     "range": 3.635,
+     "files": {
+      "high": {
+       "url": "hull.pedestal-bench.light.53b83b64.webp",
+       "bytes": 322720
+      },
+      "low": {
+       "url": "hull.pedestal-bench.light.low.b20f30ef.webp",
+       "bytes": 133304
+      }
+     }
+    },
+    {
+     "when": {
+      "seating": [
+       "benches"
+      ],
+      "front": [
+       "inflatable"
+      ]
+     },
+     "range": 3.635,
+     "files": {
+      "high": {
+       "url": "hull.benches-inflatable.light.725f9b67.webp",
+       "bytes": 326614
+      },
+      "low": {
+       "url": "hull.benches-inflatable.light.low.1493b608.webp",
+       "bytes": 134238
       }
      }
     },
@@ -302,27 +323,6 @@
      "when": {
       "steering": [
        "console"
-      ],
-      "deck": [
-       "full"
-      ]
-     },
-     "range": 3.504,
-     "files": {
-      "high": {
-       "url": "hull-side.console-full.light.da1daa93.webp",
-       "bytes": 24314
-      },
-      "low": {
-       "url": "hull-side.console-full.light.low.38c82b1d.webp",
-       "bytes": 10214
-      }
-     }
-    },
-    {
-     "when": {
-      "steering": [
-       "console"
       ]
      },
      "range": 3.504,
@@ -334,6 +334,27 @@
       "low": {
        "url": "hull-side.console.light.low.1dc8cd76.webp",
        "bytes": 10536
+      }
+     }
+    },
+    {
+     "when": {
+      "seating": [
+       "benches"
+      ],
+      "front": [
+       "inflatable"
+      ]
+     },
+     "range": 3.709,
+     "files": {
+      "high": {
+       "url": "hull-side.benches-inflatable.light.d1c29c14.webp",
+       "bytes": 35574
+      },
+      "low": {
+       "url": "hull-side.benches-inflatable.light.low.d9e9fd5e.webp",
+       "bytes": 18650
       }
      }
     },
@@ -372,6 +393,27 @@
     }
    },
    "light": [
+    {
+     "when": {
+      "seating": [
+       "pedestal"
+      ],
+      "front": [
+       "bench"
+      ]
+     },
+     "range": 3.643,
+     "files": {
+      "high": {
+       "url": "hull-side-pedestal.pedestal-bench.light.264c43d2.webp",
+       "bytes": 40684
+      },
+      "low": {
+       "url": "hull-side-pedestal.pedestal-bench.light.low.bf95d63d.webp",
+       "bytes": 19826
+      }
+     }
+    },
     {
      "range": 3.508,
      "files": {
@@ -422,6 +464,48 @@
       "low": {
        "url": "interior-tiller.storage.light.low.e3c84408.webp",
        "bytes": 12454
+      }
+     }
+    },
+    {
+     "when": {
+      "seating": [
+       "pedestal"
+      ],
+      "front": [
+       "bench"
+      ]
+     },
+     "range": 3.512,
+     "files": {
+      "high": {
+       "url": "interior-tiller.pedestal-bench.light.4456e281.webp",
+       "bytes": 46308
+      },
+      "low": {
+       "url": "interior-tiller.pedestal-bench.light.low.9ffe9e2d.webp",
+       "bytes": 19974
+      }
+     }
+    },
+    {
+     "when": {
+      "seating": [
+       "benches"
+      ],
+      "front": [
+       "inflatable"
+      ]
+     },
+     "range": 3.512,
+     "files": {
+      "high": {
+       "url": "interior-tiller.benches-inflatable.light.bcf8d323.webp",
+       "bytes": 49776
+      },
+      "low": {
+       "url": "interior-tiller.benches-inflatable.light.low.b974e4a4.webp",
+       "bytes": 21306
       }
      }
     },
@@ -538,6 +622,27 @@
    },
    "light": [
     {
+     "when": {
+      "seating": [
+       "benches"
+      ],
+      "front": [
+       "inflatable"
+      ]
+     },
+     "range": 3.709,
+     "files": {
+      "high": {
+       "url": "seats-benches.benches-inflatable.light.5809a187.webp",
+       "bytes": 84552
+      },
+      "low": {
+       "url": "seats-benches.benches-inflatable.light.low.695e94d3.webp",
+       "bytes": 40216
+      }
+     }
+    },
+    {
      "range": 3.643,
      "files": {
       "high": {
@@ -555,8 +660,8 @@
   {
    "id": "bench-front",
    "when": {
-    "seating": [
-     "benches"
+    "front": [
+     "bench"
     ]
    },
    "files": {
@@ -985,6 +1090,27 @@
    },
    "light": [
     {
+     "when": {
+      "seating": [
+       "pedestal"
+      ],
+      "front": [
+       "bench"
+      ]
+     },
+     "range": 3.709,
+     "files": {
+      "high": {
+       "url": "pedestal.pedestal-bench.light.4d5afe92.webp",
+       "bytes": 107868
+      },
+      "low": {
+       "url": "pedestal.pedestal-bench.light.low.b02357b0.webp",
+       "bytes": 45038
+      }
+     }
+    },
+    {
      "range": 3.709,
      "files": {
       "high": {
@@ -1002,8 +1128,8 @@
   {
    "id": "seat-inflatable",
    "when": {
-    "seating": [
-     "pedestal"
+    "front": [
+     "inflatable"
     ]
    },
    "files": {
@@ -1145,9 +1271,6 @@
    "when": {
     "steering": [
      "console"
-    ],
-    "deck": [
-     "short"
     ]
    },
    "files": {
@@ -1191,44 +1314,6 @@
       "low": {
        "url": "deck-short.console.light.low.09f39dac.webp",
        "bytes": 16398
-      }
-     }
-    }
-   ]
-  },
-  {
-   "id": "deck-full",
-   "when": {
-    "steering": [
-     "console"
-    ],
-    "deck": [
-     "full"
-    ]
-   },
-   "files": {
-    "high": {
-     "url": "deck-full.high.43ba78f9.glb",
-     "bytes": 501864,
-     "triangles": 29764
-    },
-    "low": {
-     "url": "deck-full.low.b83a6ff0.glb",
-     "bytes": 277600,
-     "triangles": 13640
-    }
-   },
-   "light": [
-    {
-     "range": 3.217,
-     "files": {
-      "high": {
-       "url": "deck-full.console-full.light.41590735.webp",
-       "bytes": 81024
-      },
-      "low": {
-       "url": "deck-full.console-full.light.low.e1795eba.webp",
-       "bytes": 22724
       }
      }
     }
